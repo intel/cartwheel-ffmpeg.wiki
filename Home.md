@@ -1,6 +1,6 @@
 Welcome to the cartwheel-ffmpeg wiki!
 
-[FFmpeg*](http://ffmpeg.org/)
+### [FFmpeg*](http://ffmpeg.org/)
 
 The leading and most widely adopted open source multimedia framework is able to decode, encode, transcode, mux, demux, stream, filter, and play almost anything that humans and machines have created. FFmpeg supports the most obscure, old formats up to the most advanced stage. It's also highly portable under a wide variety of build environments, machine architectures, and configurations.
 
@@ -12,12 +12,16 @@ Figure 1. FFmpeg framework and plug-ins
 
 Supply hardware acceleration based on the low-level VAAPI interface with this FFmpeg plug-in. It takes advantage of the industry-standard VAAPI to run high-performance video codecs, video processing, and transcoding capabilities on an Intel GPU.
 
-[Intel® Quick Sync Video for FFmpeg](http://trac.ffmpeg.org/wiki/Hardware/VAAPI)
+### [Intel® Quick Sync Video for FFmpeg](http://trac.ffmpeg.org/wiki/Hardware/VAAPI)
 
 This FFmpeg plug-in supplies hardware acceleration based on Intel GPUs. It provides a high-performance video codec, video processing, and transcoding capability based on the Intel® Media SDK.
 
-OpenCL™ Standard for FFmpeg
+### OpenCL™ Standard for FFmpeg
 
 You can provide hardware acceleration based on the industrial OpenCL™ standard for CPUs and GPUs with this FFmpeg plug-in. It's used to accelerate video-processing filters.
 
-### [cartwheel gstreamer history release](https://github.com/intel/cartwheel-ffmpeg/wiki/history-release)
+### Distributed License LGPLv2.1
+
+### [how to build cartwheel ffmpeg](https://github.com/intel/cartwheel-ffmpeg/wiki/how-to-build-cartwheel-ffmpeg)
+
+### [cartwheel ffmpeg history release](https://github.com/intel/cartwheel-ffmpeg/wiki/history-release)

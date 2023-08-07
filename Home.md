@@ -14,7 +14,14 @@ Supply hardware acceleration based on the low-level VAAPI interface with this FF
 
 ### [Intel® Quick Sync Video for FFmpeg](http://trac.ffmpeg.org/wiki/Hardware/VAAPI)
 
-This FFmpeg plug-in supplies hardware acceleration based on Intel GPUs. It provides a high-performance video codec, video processing, and transcoding capability based on the Intel® Media SDK.
+This FFmpeg plug-in supplies hardware acceleration based on Intel GPUs. It provides a high-performance video codec, video processing, and transcoding capability based on the Intel® oneAPI Video Processing Library or Intel® Media SDK.
+
+Intel VPL Repository on GitHub
+* [Intel® oneAPI Video Processing Library (oneVPL)](https://github.com/oneapi-src/oneVPL)
+* [Intel® oneVPL GPU Runtime](https://github.com/oneapi-src/oneVPL-intel-gpu)
+
+Intel Media SDK Repository on GitHub
+* [Intel Media SDK Repository on GitHub*](https://github.com/Intel-Media-SDK/MediaSDK)
 
 ### OpenCL™ Standard for FFmpeg
 

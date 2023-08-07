@@ -8,7 +8,7 @@ Intel helps develop and supply patches to support video hardware acceleration on
 ![image](https://github.com/intel/cartwheel-ffmpeg/assets/7791504/b37c6884-9c5a-4acd-b303-38f57da22fcd)
 Figure 1. FFmpeg framework and plug-ins
 
-[Video Acceleration API for Fmpeg](http://trac.ffmpeg.org/wiki/Hardware/VAAPI)
+### [Video Acceleration API for Fmpeg](http://trac.ffmpeg.org/wiki/Hardware/VAAPI)
 
 Supply hardware acceleration based on the low-level VAAPI interface with this FFmpeg plug-in. It takes advantage of the industry-standard VAAPI to run high-performance video codecs, video processing, and transcoding capabilities on an Intel GPU.
 

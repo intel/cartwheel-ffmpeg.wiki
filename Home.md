@@ -19,3 +19,5 @@ This FFmpeg plug-in supplies hardware acceleration based on Intel GPUs. It provi
 OpenCL™ Standard for FFmpeg
 
 You can provide hardware acceleration based on the industrial OpenCL™ standard for CPUs and GPUs with this FFmpeg plug-in. It's used to accelerate video-processing filters.
+
+### [cartwheel gstreamer history release](https://github.com/intel/cartwheel-ffmpeg/wiki/history-release)

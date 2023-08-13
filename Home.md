@@ -4,9 +4,11 @@ Welcome to the cartwheel-ffmpeg wiki!
 
 The leading and most widely adopted open source multimedia framework is able to decode, encode, transcode, mux, demux, stream, filter, and play almost anything that humans and machines have created. FFmpeg supports the most obscure, old formats up to the most advanced stage. It's also highly portable under a wide variety of build environments, machine architectures, and configurations.
 
-Intel helps develop and supply patches to support video hardware acceleration on Intel® GPUs in ffmpeg-vaapi, ffmpeg-qsv, ffmpeg-ocl, and other plug-ins shown in Figure 1.
-![image](https://github.com/intel/cartwheel-ffmpeg/assets/7791504/b37c6884-9c5a-4acd-b303-38f57da22fcd)
-Figure 1. FFmpeg framework and plug-ins
+Intel helps develop and supply patches to support video hardware acceleration on Intel® GPUs in ffmpeg-vaapi, ffmpeg-qsv, ffmpeg-ocl, and other plug-ins shown in Figure 1 and 2.
+<img width="1127" alt="ffmpeggstreamer media stack call diagram slide1" src="https://github.com/intel/cartwheel-ffmpeg/assets/7791504/5b7a8ee3-8d16-4198-955d-bcbb2c17ae67">
+Figure 1. Linux FFmpeg framework and plug-ins
+<img width="1206" alt="ffmpeggstreamer media stack call diagram slide2" src="https://github.com/intel/cartwheel-ffmpeg/assets/7791504/2311f312-404f-4bfb-9b6e-3fd3de369b44">
+Figure 2. Windows FFmpeg framework and plug-ins
 
 ### [Video Acceleration API for Fmpeg](http://trac.ffmpeg.org/wiki/Hardware/VAAPI)
 

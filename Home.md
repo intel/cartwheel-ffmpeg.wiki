@@ -10,7 +10,7 @@ Figure 1. Linux FFmpeg framework and plug-ins
 <img width="1206" alt="ffmpeggstreamer media stack call diagram slide2" src="https://github.com/intel/cartwheel-ffmpeg/assets/7791504/2311f312-404f-4bfb-9b6e-3fd3de369b44">
 Figure 2. Windows FFmpeg framework and plug-ins
 
-### [Video Acceleration API for Fmpeg](http://trac.ffmpeg.org/wiki/Hardware/VAAPI)
+### [Video Acceleration API for FFmpeg](http://trac.ffmpeg.org/wiki/Hardware/VAAPI)
 
 Supply hardware acceleration based on the low-level VAAPI interface with this FFmpeg plug-in. It takes advantage of the industry-standard VAAPI to run high-performance video codecs, video processing, and transcoding capabilities on an Intel GPU.
 

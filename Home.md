@@ -32,6 +32,6 @@ You can provide hardware acceleration based on the industrial OpenCL™ standard
 ### Distributed License LGPLv2.1
 
 ### [how to build cartwheel ffmpeg on Linux](https://github.com/intel/cartwheel-ffmpeg/wiki/how-to-build-cartwheel-ffmpeg-on-Linux)
-### [how to build cartwheel cartwheel ffmpeg on Windows](https://github.com/intel/cartwheel-ffmpeg/wiki/how-to-build-cartwheel-ffmpeg-on-Windows)
+### [how to build cartwheel ffmpeg on Windows](https://github.com/intel/cartwheel-ffmpeg/wiki/how-to-build-cartwheel-ffmpeg-on-Windows)
 
 ### [cartwheel ffmpeg history release](https://github.com/intel/cartwheel-ffmpeg/wiki/history-release)

@@ -30,8 +30,6 @@
   libdir=C:\msys64\home\username\oneVPL\build\Release  
 
 ## Cartwheel-FFmpeg build instruction with oneVPL enabled
-* Open MSYS2 Shell from the command prompt above 
-  C:\msys64\msys2_shell.cmd -mingw64  
 
 * In mingw64 environment  
 

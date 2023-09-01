@@ -9,11 +9,10 @@
 * In C:\msys64\msys2_shell.cmd, edit rem set MSYS2_PATH_TYPE=inherit to set MSYS2_PATH_TYPE=inherit (remove rem)
 * Launch Visual Studio x64 Native Tools Command Prompt for VS 2019 from start menu 
 * Run following command from the command prompt above (use the correct drive and location of your MSYS2 installation)
-
-$C:\msys64\msys2_shell.cmd -mingw64
+$C:\msys64\msys2_shell.cmd -mingw64  
 
 * Now you have mingw64 window open, next get the latest packages
-$pacman -S make gcc pkg-config perl diffutils git
+$pacman -S make gcc pkg-config perl diffutils git  
 
 * Rename or remove link.exe in the MSYS2 usr bin folder (E.g. C:\msys64\usr\bin\link.exe) to prevent conflict with MSVC link.exe
 * Download YASM executable from http://yasm.tortall.net/Download.html. You have to download the "general use" binaries and NOT the ones for VS2010. The last tested version was yasm-1.3.0-win64.exe.
@@ -21,11 +20,14 @@ $pacman -S make gcc pkg-config perl diffutils git
 
 ## Verify your Environment Setup
 * In the Mingw64 shell verify that all the tools below are setup properly by running the following commands
-$which cl
+$which cl  
+
 /c/Program Files (x86)/Microsoft Visual Studio/2019/Community/VC/Tools/MSVC/14.29.30037/bin/HostX86/x64/cl
-$which link
+$which link  
+
 /c/Program Files (x86)/Microsoft Visual Studio/2019/Community/VC/Tools/MSVC/14.29.30037/bin/HostX86/x64/link
-$which yasm
+$which yasm  
+
 /usr/bin/yasm
 Verify that the tools are in the path and point to the right location where MSYS2 and Visual Studio are installed
 

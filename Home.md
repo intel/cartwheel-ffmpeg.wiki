@@ -33,5 +33,7 @@ You can provide hardware acceleration based on the industrial OpenCL™ standard
 
 ### [how to build cartwheel ffmpeg on Linux](https://github.com/intel/cartwheel-ffmpeg/wiki/how-to-build-cartwheel-ffmpeg-on-Linux)
 ### [how to build cartwheel ffmpeg on Windows](https://github.com/intel/cartwheel-ffmpeg/wiki/how-to-build-cartwheel-ffmpeg-on-Windows)
-
+### [how‐to‐build‐cartwheel‐ffmpeg‐openvino‐on‐linux](https://github.com/intel/cartwheel-ffmpeg/wiki/how%E2%80%90to%E2%80%90build%E2%80%90cartwheel%E2%80%90ffmpeg%E2%80%90openvino%E2%80%90on%E2%80%90linux)
+### [how‐to‐build‐cartwheel‐ffmpeg‐libtorch‐on‐linux](https://github.com/intel/cartwheel-ffmpeg/wiki/how%E2%80%90to%E2%80%90build%E2%80%90cartwheel%E2%80%90ffmpeg%E2%80%90libtorch%E2%80%90on%E2%80%90linux)
+### [FFMpeg Windows CAPs on Different Backends (QSV, vaapi, d3d11)](https://github.com/intel/cartwheel-ffmpeg/wiki/FFMpeg-Windows-CAPs-on-Different-Backends-(QSV,-vaapi,-d3d11))
 ### [cartwheel ffmpeg history release](https://github.com/intel/cartwheel-ffmpeg/wiki/history-release)

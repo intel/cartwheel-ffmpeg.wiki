@@ -31,6 +31,7 @@ You can provide hardware acceleration based on the industrial OpenCL™ standard
 
 ### Distributed License LGPLv2.1
 
-### [How to build](https://github.com/intel/cartwheel-ffmpeg/wiki/How-to-build-cartwheel-ffmpeg)
+### [DNN-for-Media-AI-workloads-(openvino,-pytorch,-tensorflow)](https://github.com/intel-innersource/libraries.media.middleware.cartwheel.ffmpeg/wiki/FFMpeg%E2%80%90DNN-for-Media-AI-workloads-(openvino,-pytorch,-tensorflow))
+### [How to build cartwheel ffmpeg](https://github.com/intel/cartwheel-ffmpeg/wiki/How-to-build-cartwheel-ffmpeg)
 ### [FFMpeg Windows CAPs on Different Backends (QSV, vaapi, d3d11)](https://github.com/intel/cartwheel-ffmpeg/wiki/FFMpeg-Windows-CAPs-on-Different-Backends-(QSV,-vaapi,-d3d11))
 ### [Release history](https://github.com/intel/cartwheel-ffmpeg/wiki/history-release)

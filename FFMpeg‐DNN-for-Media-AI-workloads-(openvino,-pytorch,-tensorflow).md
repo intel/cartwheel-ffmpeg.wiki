@@ -1,6 +1,5 @@
 # Architecture Diagram
-![image](https://github.com/intel-innersource/libraries.media.middleware.cartwheel.ffmpeg/assets/39874721/c1e0f704-bd4a-48ef-a8c4-bd99cb7d7a03)
-
+![image](https://github.com/intel/cartwheel-ffmpeg/assets/7791504/74ca6d53-ab31-40fd-83df-f2c53d64a664)
 
 # Model Support List
 Based on [open_model_zoo release 2023.0](https://github.com/openvinotoolkit/open_model_zoo/tree/2023.0.0)

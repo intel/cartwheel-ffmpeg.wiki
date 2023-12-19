@@ -2,12 +2,12 @@
 
   Please help to refer to: https://trac.ffmpeg.org/wiki/CompilationGuide/MinGW  
 
-## oneVPL build instruction
-* If you don’t have oneVPL dispatcher, you will need to build it manually  
+## libVPL build instruction
+* If you don’t have libVPL dispatcher, you will need to build it manually  
 
-  $ git clone https://github.com/oneapi-src/oneVPL.git  
+  $ git clone https://github.com/intel/libvpl.git  
 
-  $ cd oneVPL  
+  $ cd libvpl  
 
   $ mkdir build  
 
@@ -17,19 +17,19 @@
 
 * Open vpl.sln using Visual Studio in your build file.
 * Choose Release build at the top. Then find vpl solution and right click to build. 
-* After build finishes, you will get vpl.lib and libvpl.dll in oneVPL/build/Release
-* Find vpl.pc in oneVPL/build/dispatcher/pkgconfig
+* After build finishes, you will get vpl.lib and libvpl.dll in libvpl/build/Release
+* Find vpl.pc in libvpl/build/dispatcher/pkgconfig
 * Modify vpl.pc using absolute path. Make sure compiler can find vpl.lib in libdir and headers in includedir. For example  
 
-  libdir=C:/msys64/home/username/oneVPL/build/Release  
+  libdir=C:/msys64/home/username/libvpl/build/Release  
 
-  includedir=C:/msys64/home/username/oneVPL/api/vpl  
+  includedir=C:/msys64/home/username/libvpl/api/vpl  
 
   Note: Following file path cannot be recognized by mingw64  
 
-  libdir=C:\msys64\home\username\oneVPL\build\Release  
+  libdir=C:\msys64\home\username\libvpl\build\Release  
 
-## Cartwheel-FFmpeg build instruction with oneVPL enabled
+## Cartwheel-FFmpeg build instruction with libvpl enabled
 
 * In mingw64 environment  
 

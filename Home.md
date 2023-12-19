@@ -19,7 +19,7 @@ Supply hardware acceleration based on the low-level VAAPI interface with this FF
 This FFmpeg plug-in supplies hardware acceleration based on Intel GPUs. It provides a high-performance video codec, video processing, and transcoding capability based on the Intel® oneAPI Video Processing Library or Intel® Media SDK.
 
 Intel VPL Repository on GitHub
-* [Intel® oneAPI Video Processing Library (oneVPL)](https://github.com/oneapi-src/oneVPL)
+* [Intel® oneAPI Video Processing Library (LibVPL)](https://github.com/intel/libvpl)
 * [Intel® oneVPL GPU Runtime](https://github.com/oneapi-src/oneVPL-intel-gpu)
 
 Intel Media SDK Repository on GitHub

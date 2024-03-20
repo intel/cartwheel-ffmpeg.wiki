@@ -1,5 +1,5 @@
 # How to build ffmpeg-libtorch
-## install ipex
+## Install ipex
 1. install oneAPI base toolkit:
     https://www.intel.com/content/www/us/en/developer/tools/oneapi/base-toolkit-download.html
 2. install ipex
@@ -9,7 +9,7 @@
 ```shell
 $ source /opt/intel/oneapi/setvars.sh
 ```
-## get ffmpeg-libtorch
+## Build ffmpeg-libtorch
 ```shell
 $ git clone https://github.com/intel/cartwheel-ffmpeg --recursive
 $ cd cartwheel-ffmpeg
@@ -23,8 +23,8 @@ Build.
 $ ./configure --enable-libtorch --extra-cflags='-I/usr/local/lib/python3.10/dist-packages/torch/include/torch/csrc/api/include -I/usr/local/lib/python3.10/dist-packages/torch/include' --extra-ldflags='-L/usr/local/lib/python3.10/dist-packages/torch/lib -L/usr/local/lib/python3.10/dist-packages/intel_extension_for_pytorch/lib'
 $ make && make install
 ```
-## convert pytorch model to torch::jit model
-https://pytorch.org/docs/stable/jit.html
+## Convert pytorch model to torchscript model
+[Convert to torchscript](https://pytorch.org/tutorials/advanced/cpp_export.html)
 ## ffmpeg example command
 ```shell
 $ ffmpeg -i input.mp4 -vf format=rgb24,dnn_processing=dnn_backend=torch:model=model.pt:input_nb=9:backend_configs=device=xpu,format=yuv420p output.mp4

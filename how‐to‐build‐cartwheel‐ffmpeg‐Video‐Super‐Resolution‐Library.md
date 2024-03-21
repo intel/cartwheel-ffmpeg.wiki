@@ -51,7 +51,7 @@ $ cd ..
 ```
 ### copy filter files to your working folder
 ```shell
-$ copy -r Video-Super-Resolution-Library/filters* ./
+$ cp -r Video-Super-Resolution-Library/filters* ./
 ```
 ## ffmpeg command
 ```shell

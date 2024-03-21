@@ -25,13 +25,29 @@ $ ./configure --enable-libopenvino
 $ make && make install
 ```
 ## Get OpenVINO model
-### Open Model zoo
-[Model Zoo](https://docs.openvino.ai/2024/documentation/legacy-features/model-zoo.html)
-### Convert from other framework
-[Convert to OpenVINO IR](https://docs.openvino.ai/2023.3/openvino_docs_OV_Converter_UG_prepare_model_convert_model_Convert_Model_IR.html)
-
+### [Open Model zoo](https://docs.openvino.ai/2024/documentation/legacy-features/model-zoo.html)
+1. Install Python (version 3.6 or higher), [setuptools](https://pypi.org/project/setuptools/)
+2. Install [openvino-dev](https://pypi.org/project/openvino-dev/) Python* package to obtain Model Optimizer and Post-Training Optimization Toolkit:
+```
+pip install openvino-dev
+```
+3. Download all models. There will be two folders: _intel_ and _public_. If omz_downloader is not added into your $PATH, you may find it at `~/.local/bin`.
+```
+omz_downloader --all
+```
+4. Convert models in _public_ to openvino. Please keep _public_ folder in current folder:
+```
+omz_converter --all
+```
+if it doesn't find mo.py, please manually set it.
+```
+omz_converter --all --mo my/openvino/path/model_optimizer/mo.py
+```
 
 ## ffmpeg example command
-```shell
-$ ffmpeg -i input.mp4 -vf dnn_processing=dnn_backend=openvino:model=model.xml:input=input_name:output=output_name:backend_configs=device=GPU,format=yuv420p output.mp4
+[command-example](https://github.com/intel/cartwheel-ffmpeg/wiki/FFMpeg%E2%80%90DNN-for-Media-AI-workloads-(openvino,-pytorch,-tensorflow)#command-example)
+
+## Advance usage
+#### Convert other py/tf/onnx models to openvino. (make sure model's input/output format meet the ffmpeg-dnn's requirements)
+[Convert to OpenVINO IR](https://docs.openvino.ai/2023.3/openvino_docs_OV_Converter_UG_prepare_model_convert_model_Convert_Model_IR.html)
 ```

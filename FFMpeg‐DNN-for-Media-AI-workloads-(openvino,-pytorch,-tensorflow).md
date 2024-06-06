@@ -157,7 +157,7 @@ fbcnn | OpenVino | FP16, FP32 | FP16, FP32
 # command example
 ## dnn_detect
 ### ssd
-_ffmpeg -i input.png -vf format=rgb24,dnn_detect=dnn_backend=openvino:model=intel/person-detection-0200/FP32/person-detection-0200.xml:input=image:output=detection_out -y output.jpg_
+_ffmpeg -i input.png -vf format=rgb24,dnn_detect=dnn_backend=openvino:model=intel/person-detection-0200/FP32/person-detection-0200.xml -y output.jpg_
 ### yolov1-v2
 _ffmpeg -i input.jpg -vf dnn_detect=dnn_backend=openvino:model_type=yolo:cell_w=19:cell_h=19:nb_classes=80:model=public/yolo-v2-tf/FP32/yolo-v2-tf.xml:anchors="0.57273f&0.677385f&1.87446f&2.06253f&3.33843f&5.47434f&7.88282f&3.52778f&9.77052f&9.16828f" -y output.jpg_
 ### yolov3
@@ -170,7 +170,7 @@ _ffmpeg -i input.jpg -vf **dnn_detect**=dnn_backend=openvino:model=public/mobile
 
 
 ## dnn_processing
-_ffmpeg -i input.jpg -vf format=rgb24,dnn_processing=dnn_backend=openvino:model=public/fast-neural-style-mosaic-onnx/FP32/fast-neural-style-mosaic-onnx.xml:backend_configs="input_resizable=1" -y output.png_
+_ffmpeg -i input.jpg -vf format=rgb24,dnn_processing=dnn_backend=openvino:model=public/fast-neural-style-mosaic-onnx/FP32/fast-neural-style-mosaic-onnx.xml:input_resizable=1" -y output.png_
 
 ## command options
 ### input and output
@@ -195,8 +195,4 @@ _ffmpeg -i input.jpg -vf dnn_detect=dnn_backend=openvino:model=intel/person-dete
 ## device
 You can use backend option "deivce" to choose the target device (CPU, GPU and NPU)
 
-_ffmpeg -i input.jpg -vf dnn_detect=dnn_backend=openvino:model=intel/person-detection-0200/FP32/person-detection-0200.xml:**backend_configs="device=GPU"** -y output.jpg_
-
-If there are more than one backend options, please use "&" to split them:
-
-_backend_configs="input_resizable=1&device=GPU"_
+_ffmpeg -i input.jpg -vf dnn_detect=dnn_backend=openvino:model=intel/person-detection-0200/FP32/person-detection-0200.xml:**device=GPU** -y output.jpg_

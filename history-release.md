@@ -1,4 +1,5 @@
 Intel ffmpeg patches upstream queue history release
+* [Intel ffmpeg patches upstream 2024q1 queue](https://github.com/intel/cartwheel-ffmpeg/releases/tag/2024q1)
 * [Intel ffmpeg patches upstream 2023q4 queue](https://github.com/intel/cartwheel-ffmpeg/releases/tag/2023q4)
 * [Intel ffmpeg patches upstream 2023q3 queue](https://github.com/intel/cartwheel-ffmpeg/releases/tag/2023q3)
 * [Intel ffmpeg patches upstream 2023q2 queue](https://github.com/intel/cartwheel-ffmpeg/releases/tag/2023q2)
